@@ -1,0 +1,27 @@
+# Public distribution only. Keep character projects and build outputs elsewhere.
+/*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/agents/
+!/assets/
+!/references/
+!/scripts/
+/agents/*
+!/agents/openai.yaml
+/assets/*
+!/assets/brief.md
+/references/*
+!/references/*.md
+/scripts/*
+!/scripts/*.py
+!/scripts/*.mjs
+!/scripts/*.cjs
+**/__pycache__/
+**/node_modules/
+*.zip
+*.moc3
+*.cmo3
+*.psd
+*.env
+*.pem
