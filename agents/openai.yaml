@@ -1,0 +1,4 @@
+interface:
+  display_name: "Live2D 角色制作"
+  short_description: "按转动范围拆件补画，同帧修正脸型、物理和光影，验证工作台与 VTS 模型"
+  default_prompt: "用 $live2d-character 检查我的角色图或已有模型，按我指定的版本和转动范围制作或返修，给出同姿势预览并验证我要求的交付物。"
