@@ -1,6 +1,6 @@
-# Live2D RigAgent · Your AI Rigging Partner
+# Live2D Rigging Skill · From Illustration to Animation
 
-**Build a Live2D character with Codex, starting from your illustration.** Already have a rig? Tell Codex where the motion looks wrong, then compare both versions at the same pose.
+**Work with an AI assistant to rig blinks, head turns and hair movement from your illustration.** Already have a rig? Try “She doesn’t look like herself in profile.” Then compare the same head turn before and after the fix.
 
 [▶ Watch on Bilibili](https://www.bilibili.com/video/BV1rcUcz3EaS/) · [Install](#install) · [Try a prompt](#try-a-prompt) · [A real repair](#a-real-repair) · [简体中文](README.md)
 
@@ -8,7 +8,7 @@
 
 [At 0:08](https://www.bilibili.com/video/BV1rcUcz3EaS/?t=8), watch the bangs, curls and hem settle at different times after a turn. [At 0:20](https://www.bilibili.com/video/BV1rcUcz3EaS/?t=20), watch the eyes and mouth change together across expressions.
 
-You choose which features to preserve and how far the character should turn. The skill guides Codex through layer separation, painting hidden areas, rigging, physics and review. What the agent can edit depends on your source files and local tools.
+You choose which features to preserve and how far the character should turn. The skill guides your AI assistant through layer separation, painting hidden areas, rigging, physics and review. What the agent can edit depends on your source files and local tools.
 
 > Bring artwork you have permission to use. This repository contains the skill, a project brief, guides and utilities. The character in the video, artwork, textures, PSDs, models and character-specific projects and code are excluded.
 
@@ -17,7 +17,7 @@ You choose which features to preserve and how far the character should turn. The
 Send this to Codex.
 
 ```text
-Use $skill-installer to install https://github.com/dunredify/Live2D-RigAgent
+Use $skill-installer to install https://github.com/dunredify/Live2D-Rigging-Skill
 The skill lives at the repository root. Use path . and name live2d-character.
 If that name already exists, tell me before overwriting anything.
 ```
@@ -27,7 +27,7 @@ Restart Codex. Start a new chat, type `$live2d-character` and attach your illust
 <details>
 <summary>Manual installation</summary>
 
-[Download the ZIP](https://github.com/dunredify/Live2D-RigAgent/archive/refs/heads/main.zip). Extract it, rename the folder containing `SKILL.md` to `live2d-character`, and place it in your skills directory. Back up an existing installation first.
+[Download the ZIP](https://github.com/dunredify/Live2D-Rigging-Skill/archive/refs/heads/main.zip). Extract it, rename the folder containing `SKILL.md` to `live2d-character`, and place it in your skills directory. Back up an existing installation first.
 
 - Windows should have `%USERPROFILE%\.codex\skills\live2d-character\SKILL.md`
 - macOS and Linux should have `~/.codex/skills/live2d-character/SKILL.md`
