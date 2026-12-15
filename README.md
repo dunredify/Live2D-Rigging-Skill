@@ -1,4 +1,4 @@
-# Live2D Character · Codex Skill
+# Live2D RigAgent · 你的 AI 建模搭档
 
 **把立绘交给 Codex，和它一起让角色动起来。** 已有模型？直接告诉它「转头到侧面就不像她了」，再用同一个动作看它改得怎么样。
 
@@ -17,7 +17,7 @@
 复制给 Codex 即可。
 
 ```text
-请用 $skill-installer 安装 https://github.com/dunredify/live2d-character
+请用 $skill-installer 安装 https://github.com/dunredify/Live2D-RigAgent
 仓库根目录就是 Skill，路径为 .，安装名为 live2d-character。
 如果已有同名目录，先告诉我，不要覆盖。
 ```
@@ -27,7 +27,7 @@
 <details>
 <summary>手动安装</summary>
 
-[下载 ZIP](https://github.com/dunredify/live2d-character/archive/refs/heads/main.zip)，解压后将直接包含 `SKILL.md` 的文件夹改名为 `live2d-character`，放入个人技能目录。已有同名目录时先备份。
+[下载 ZIP](https://github.com/dunredify/Live2D-RigAgent/archive/refs/heads/main.zip)，解压后将直接包含 `SKILL.md` 的文件夹改名为 `live2d-character`，放入个人技能目录。已有同名目录时先备份。
 
 - Windows 下应能打开 `%USERPROFILE%\.codex\skills\live2d-character\SKILL.md`
 - macOS 和 Linux 下应能打开 `~/.codex/skills/live2d-character/SKILL.md`
