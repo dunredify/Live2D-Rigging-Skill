@@ -1,6 +1,6 @@
-# Live2D RigAgent · 你的 AI 建模搭档
+# Live2D Rigging Skill · 从立绘到会动的角色
 
-**把立绘交给 Codex，和它一起让角色动起来。** 已有模型？直接告诉它「转头到侧面就不像她了」，再用同一个动作看它改得怎么样。
+**把立绘交给 AI 助手，和它一起做出眨眼、转头和发丝摆动。** 已有模型？告诉它「转到侧面就不像她了」，再用同一个动作对比修改前后。
 
 [▶ 看 B 站成片](https://www.bilibili.com/video/BV1rcUcz3EaS/)　·　[安装 Skill](#安装-skill)　·　[发出第一条指令](#发出第一条指令)　·　[看返修过程](#一次真实返修)　·　[English](README.en.md)
 
@@ -8,7 +8,7 @@
 
 [第 8 秒](https://www.bilibili.com/video/BV1rcUcz3EaS/?t=8)，角色转身停下后，留意刘海、卷发和衣摆回落的先后。[第 20 秒](https://www.bilibili.com/video/BV1rcUcz3EaS/?t=20)，看她切换表情时，眼睛和嘴角怎么配合。
 
-这个 Skill 把拆件、补画、绑定、物理和验收的经验交给 Agent。你决定哪些神态要保留、动作做到多大，Codex 根据你的素材和本机工具修改工程，交回预览供你挑选。
+你决定哪些神态要保留、动作做到多大。这个 Skill 指导 AI 助手用你的素材和本机工具拆件、补画、绑定、调试物理，再生成预览供你挑选。
 
 > **给从 B 站来的朋友**　请用自己的角色体验。仓库提供通用 Skill、制作单和检查工具，视频角色的原画、拆件、贴图、PSD、模型、案例工程及专用代码均不随附。
 
@@ -17,7 +17,7 @@
 复制给 Codex 即可。
 
 ```text
-请用 $skill-installer 安装 https://github.com/dunredify/Live2D-RigAgent
+请用 $skill-installer 安装 https://github.com/dunredify/Live2D-Rigging-Skill
 仓库根目录就是 Skill，路径为 .，安装名为 live2d-character。
 如果已有同名目录，先告诉我，不要覆盖。
 ```
@@ -27,7 +27,7 @@
 <details>
 <summary>手动安装</summary>
 
-[下载 ZIP](https://github.com/dunredify/Live2D-RigAgent/archive/refs/heads/main.zip)，解压后将直接包含 `SKILL.md` 的文件夹改名为 `live2d-character`，放入个人技能目录。已有同名目录时先备份。
+[下载 ZIP](https://github.com/dunredify/Live2D-Rigging-Skill/archive/refs/heads/main.zip)，解压后将直接包含 `SKILL.md` 的文件夹改名为 `live2d-character`，放入个人技能目录。已有同名目录时先备份。
 
 - Windows 下应能打开 `%USERPROFILE%\.codex\skills\live2d-character\SKILL.md`
 - macOS 和 Linux 下应能打开 `~/.codex/skills/live2d-character/SKILL.md`
